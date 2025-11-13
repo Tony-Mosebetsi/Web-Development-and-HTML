@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic HTML5, Accessibility & SEO Demo Page | Build with Purpose</title>
+    <meta name="description" content="A demonstration of a basic, well-structured HTML5 page focusing on semantic elements, web accessibility best practices, and foundational on-page SEO techniques." >
+</head>
+
+<body>
+    <header>
+        <h1>Semantic Web Design Principles</h1>
+        <p>Building a foundation that works for everyone and everything.</p>
+
+        <nav aria-label="Main Page Navigation">
+            <ul>
+                <li><a href="#accessibility-tips">Accessibility Tips</a></li>
+                <li><a href="#seo-basics">SEO Basics</a></li>
+                <li><a href="#contact-info">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accessibility-tips">
+            <h2>Web Accessibility: Designing for Everyone</h2>
+            <p>Accessibility (often shortened to "A11Y") is about ensuring all users, regardless of ability, can perceive, understand, navigate, and interact with the web.</p>
+
+            <article>
+                <h3>Why Semantics Matter for A11Y</h3>
+                <p>Screen readers rely heavily on semantic HTML to convey structure and meaning. When you use a proper `<h2>` instead of styling a `<div>` to *look* like one, you're giving the software a clear instruction on the content hierarchy. This is pure gold for non-visual users.</p>
+
+                <figure>
+                    <img src="placeholder.jpg" alt="Diagram showing the benefits of proper HTML semantics for screen readers and SEO." height="200" width="300">
+                    <figcaption>The foundation of a good website is its markup.</figcaption>
+                </figure>
+            </article>
+
+            <blockquote>
+                <p>The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect.</p>
+                <footer>— Tim Berners-Lee, Inventor of the World Wide Web</footer>
+            </blockquote>
+
+        </section>
+
+        <section id="seo-basics">
+            <h2>On-Page SEO Fundamentals</h2>
+            <p>Search Engine Optimization (SEO) is the practice of increasing the quantity and quality of traffic to your website through organic search engine results.</p>
+
+            <h3>Structured Content for Crawlers</h3>
+            <p>Search engine spiders (crawlers) interpret your page structure through the heading hierarchy (`<h1>`, `<h2>`, etc.) and semantic tags. A clean structure helps them understand the *context* and *importance* of your content, leading to better indexing and ranking.</p>
+
+            <details>
+                <summary>Click to see a simple SEO Checklist</summary>
+                <ul>
+                    <li>Descriptive `<title>` Tag</li>
+                    <li>Accurate `<meta name="description">`</li>
+                    <li>One single `<h1>` tag</li>
+                    <li>Logical heading hierarchy (`h2` before `h3`)</li>
+                    <li>Descriptive `alt` attributes for images</li>
+                </ul>
+            </details>
+        </section>
+
+        <aside>
+            <p><strong>Did you know?</strong> Using the `<label>` element with form inputs is mandatory for good accessibility! (Though we skipped forms for simplicity here, it's a critical tip).</p>
+        </aside>
+
+    </main>
+
+    <footer id="contact-info">
+        <p>&copy; 2025 Semantic Builder Demo | All Rights Reserved.</p>
+        <address>
+            Contact us: <a href="mailto:hello@example.com">hello@example.com</a>
+        </address>
+    </footer>
+
+</body>
+</html>
